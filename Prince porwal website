@@ -1,0 +1,139 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prince porwal | Student</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Basic dark theme styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .front-page {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .front-page h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .front-page p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .buttons button {
+            background-color: #333;
+            color: #f0f0f0;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buttons button:hover {
+            background-color: #555;
+        }
+
+        .hidden-section {
+            display: none;
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a1a1a;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        a {
+            color: #4da6ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Front Page -->
+    <div class="front-page">
+        <h1>Prince porwal</h1>
+        <p>B.Tech CSE (AIML) Student</p>
+
+        <div class="buttons">
+            <button onclick="showSection('about')">About Me</button>
+            <button onclick="showSection('education')">Education</button>
+            <button onclick="showSection('skills')">Skills</button>
+            <button onclick="showSection('contact')">Contact</button>
+        </div>
+    </div>
+
+    <!-- Sections -->
+    <section id="about" class="hidden-section">
+        <h2>About Me</h2>
+        <p>
+            I am a first-year B.Tech CSE (AIML) student at Shri Vaishnav Vidya Peeth Vishwavidyalaya. 
+            I enjoy programming and exploring new technologies in computer science.
+        </p>
+    </section>
+
+    <section id="education" class="hidden-section">
+        <h2>Education</h2>
+        <p>
+            <strong>Course:</strong> B.Tech CSE (AIML)<br>
+            <strong>University:</strong> Shri Vaishnav Vidya Peeth Vishwavidyalaya<br>
+            <strong>Year:</strong> First Year
+        </p>
+    </section>
+
+    <section id="skills" class="hidden-section">
+        <h2>Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>HTML & CSS</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="hidden-section">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:Prince porwal588@gmail.com">princeporwal588@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Prince porwal</p>
+  </footer>
+    <script>
+        function showSection(id) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.hidden-section');
+            sections.forEach(sec => sec.style.display = 'none');
+
+            // Show selected section
+            document.getElementById(id).style.display = 'block';
+        }
+
+        // Show About Me section by default
+        showSection('about');
+    </script>
+
+</body>
+</html>
